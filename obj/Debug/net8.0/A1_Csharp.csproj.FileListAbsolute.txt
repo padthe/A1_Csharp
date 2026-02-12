@@ -1,0 +1,14 @@
+C:\Users\npatr\OneDrive\Skrivbord\A1_Csharp\bin\Debug\net8.0\A1_Csharp.exe
+C:\Users\npatr\OneDrive\Skrivbord\A1_Csharp\bin\Debug\net8.0\A1_Csharp.deps.json
+C:\Users\npatr\OneDrive\Skrivbord\A1_Csharp\bin\Debug\net8.0\A1_Csharp.runtimeconfig.json
+C:\Users\npatr\OneDrive\Skrivbord\A1_Csharp\bin\Debug\net8.0\A1_Csharp.dll
+C:\Users\npatr\OneDrive\Skrivbord\A1_Csharp\bin\Debug\net8.0\A1_Csharp.pdb
+C:\Users\npatr\OneDrive\Skrivbord\A1_Csharp\obj\Debug\net8.0\A1_Csharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\npatr\OneDrive\Skrivbord\A1_Csharp\obj\Debug\net8.0\A1_Csharp.AssemblyInfoInputs.cache
+C:\Users\npatr\OneDrive\Skrivbord\A1_Csharp\obj\Debug\net8.0\A1_Csharp.AssemblyInfo.cs
+C:\Users\npatr\OneDrive\Skrivbord\A1_Csharp\obj\Debug\net8.0\A1_Csharp.csproj.CoreCompileInputs.cache
+C:\Users\npatr\OneDrive\Skrivbord\A1_Csharp\obj\Debug\net8.0\A1_Csharp.dll
+C:\Users\npatr\OneDrive\Skrivbord\A1_Csharp\obj\Debug\net8.0\refint\A1_Csharp.dll
+C:\Users\npatr\OneDrive\Skrivbord\A1_Csharp\obj\Debug\net8.0\A1_Csharp.pdb
+C:\Users\npatr\OneDrive\Skrivbord\A1_Csharp\obj\Debug\net8.0\A1_Csharp.genruntimeconfig.cache
+C:\Users\npatr\OneDrive\Skrivbord\A1_Csharp\obj\Debug\net8.0\ref\A1_Csharp.dll
